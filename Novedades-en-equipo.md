@@ -1,3 +1,11 @@
+******GRUPO DE TRABAJO BRIGADA Z:******
+1. Giuliano, BATISTELLA - DNI 42561123 - https://github.com/gbatistela
+2. Alejo Nicolas, CAMOLOTTO - DNI 44606044 - https://github.com/Camolotto
+3. Mauricio Emiliano, FERREYRA - DNI 38158836 - https://github.com/EmiTeck
+4. Agustin Nicolas, GALLARDO - DNI 41600077 - https://github.com/agstudio98
+5. Jorge Francisco, QUEVEDO - DNI 31218408 - https://github.com/JQuevedoJorge
+6. Oscar Alberto, QUEVEDO - DNI 34839723 - https://github.com/Oscar-Quevedo
+
 **Registro de Novedades**
 En esta sección se documentarán todos los cambios, eventos relevantes e incidencias del equipo a lo largo del desarrollo del proyecto.
 
