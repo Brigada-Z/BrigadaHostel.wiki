@@ -1,7 +1,7 @@
 ****Welcome to the BrigadaHostel****: Este espacio reúne la documentación del proyecto ******BrigadaHostel******.  
 A continuación se presenta el índice de la wiki, organizado por orden de prioridad para facilitar su navegación.
 
-****# # Índice de Wiki:****
+****Índice de Wiki:****
 
 1. [PROYECTO ABP – Módulo Full Stack I – Año 2026 – Brigada Z](Proyecto-ABP---Módulo-Full-Stack-I---Año-2026---Brigada-Z)  
    Documento central del proyecto, con síntesis y enlace al Google Doc.
