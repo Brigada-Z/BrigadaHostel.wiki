@@ -1,0 +1,1 @@
+Documento editable de Casos de Usos con respectivos Diagramas UML: https://docs.google.com/document/d/1hkv2UOZIQiuvu4rnlJ9mcQYXb5rFdIdq/edit#heading=h.mmscmozi9aj1 
