@@ -16,10 +16,19 @@ Creación de la organización en GitHub.
 Asignación inicial de roles y tareas.
 
 **Mayo 2026**
-(Completar a medida que avancen)
-Ejemplo:
-Dificultades en la coordinación de horarios.
-Reorganización de tareas del frontend.
+Martes 5 de mayo – 12:00 hs Se definió la división de tareas para la Evidencia N°2, con criterio de adecuación personal. Se acordó que las responsabilidades se rotarán conforme avance el proyecto ABP del módulo Full Stack.
+División de tareas
+1.Oscar Quevedo Programación II – Desarrollo de la vista/página Inicio / Home
+2.Jorge Quevedo Programación II – Desarrollo de la vista/página Quiénes Somos
+3.Agustín Gallardo Programación II – Desarrollo del Dashboard correspondiente a los casos de uso
+4.Giuliano Batistella Modelado y Arquitectura – Elaboración de los Diagramas de Caso de Uso (UML)
+5.Mauricio Ferreyra Modelado y Arquitectura – Descripción y organización de los casos de uso Documentación de novedades del grupo y entregables (Casos de Uso)
+6.Alejo Camolotto Módulo Full Stack – Correcciones correspondientes a la Evidencia N°1 Readme del producto software / Sistema de Branching
+
+Actividades recientes
+Jueves 7 de mayo – 20:00 hs Inicio de las wikis, reorganización y elaboración de borradores de entregables.
+Jueves 7 de mayo – 21:00 hs Modificación de la página Home, incorporando un índice: Welcome to the BrigadaHostel: Este espacio reúne la documentación del proyecto BrigadaHostel. Se agregó un índice de la wiki, organizado por orden de prioridad para facilitar la navegación.
+Jueves 7 de mayo – 22:30 a 23:30 hs Reunión informativa y estructurada para la planificación final de la división y priorización de tareas. Se trataron temas sobre el proceso del proyecto y la eliminación de obstáculos para asegurar el cumplimiento de la evidencia.
 
 **Junio 2026**
 (Completar)
