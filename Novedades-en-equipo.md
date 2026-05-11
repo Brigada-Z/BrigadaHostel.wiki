@@ -17,11 +17,12 @@ Asignación inicial de roles y tareas.
 
 **Mayo 2026**
 Lunes 11 de Mayo: Roles finales
-* Programación: Inicio/Home: Oscar Quevedo 
-* Programación: Dashboard/Quienes Somos: Jorge Quevedo 
-* Programación (Métricas) y Modelado y Arquitectura:  Dashboard y Modelado - Doc. de Casos de Uso: Mauricio Emiliano Ferreyra 
-* Programación (Operaciones) y Modelado y Arquitectura:  Dashboard y Modelado - Gráficos de Diagrama de Caso de Uso: Giuliano Batistela
-* Programacion - (Huespedes) Dashboard y Modelado - Documentacion ReadMe General y sobre sistema de Branch: Alejo Camolotto
+* Programación: Inicio/Home:  Oscar Quevedo 
+* Programacion: Sobre Nosotros: Jorge Quevedo 
+* Programacion: Dashboard  (General) - Dimension Admin/User sobre Dashboard: Agustin Gallardo
+* Programación: Sección Métricas del Dashboard - Modelado: Doc. Casos de Uso - Wikis, Novedades de Equipo: Emiliano Ferreyra 
+* Programación: Sección  Operaciones del Dashboard - Modelado:  Gráficos de Diagrama de Caso de Uso: Giuliano Batistela
+* Programación: Sección Huéspedes del Dashboard, ReadMe General y Doc.  Sistema de Branching: Alejo Camolotto
 
 Martes 5 de mayo – 12:00 hs Se definió la división de tareas para la Evidencia N°2, con criterio de adecuación personal. Se acordó que las responsabilidades se rotarán conforme avance el proyecto ABP del módulo Full Stack.
 División de tareas
