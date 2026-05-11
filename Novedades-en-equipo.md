@@ -1,5 +1,5 @@
 ******GRUPO DE TRABAJO BRIGADA Z:******
-1. Giuliano, BATISTELLA - DNI 42561123 - https://github.com/gbatistela
+1. Giuliano, BATISTELA - DNI 42561123 - https://github.com/gbatistela
 2. Alejo Nicolas, CAMOLOTTO - DNI 44606044 - https://github.com/Camolotto
 3. Mauricio Emiliano, FERREYRA - DNI 38158836 - https://github.com/EmiTeck
 4. Agustin Nicolas, GALLARDO - DNI 41600077 - https://github.com/agstudio98
@@ -16,6 +16,13 @@ Creación de la organización en GitHub.
 Asignación inicial de roles y tareas.
 
 **Mayo 2026**
+Lunes 11 de Mayo: Roles finales
+* Programación: Inicio/Home: Oscar Quevedo 
+* Programación: Dashboard/Quienes Somos: Jorge Quevedo 
+* Programación (Métricas) y Modelado y Arquitectura:  Dashboard y Modelado - Doc. de Casos de Uso: Mauricio Emiliano Ferreyra 
+* Programación (Operaciones) y Modelado y Arquitectura:  Dashboard y Modelado - Gráficos de Diagrama de Caso de Uso: Giuliano Batistela
+* Programacion - (Huespedes) Dashboard y Modelado - Documentacion ReadMe General y sobre sistema de Branch: Alejo Camolotto
+
 Martes 5 de mayo – 12:00 hs Se definió la división de tareas para la Evidencia N°2, con criterio de adecuación personal. Se acordó que las responsabilidades se rotarán conforme avance el proyecto ABP del módulo Full Stack.
 División de tareas
 * Oscar Quevedo Programación II – Desarrollo de la vista/página Inicio / Home
