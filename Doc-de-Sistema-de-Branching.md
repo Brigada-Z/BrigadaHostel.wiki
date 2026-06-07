@@ -27,7 +27,7 @@ El repositorio remoto incluye:
 - `origin/develop`
 - `origin/Modelado_EV2_Mauricio_Ferreyra`
 - `origin/feature/Modelado_EV2_Mauricio_Ferreyra_metricas`
-- `origin/feature/dashboard-ev3`
+- `origin/feature/dashboard-ev3-Agustin-Gallardo`
 - `origin/feature/index.html`
 - `origin/feature/modelado-ev3`
 - `origin/feature/quienes-somos`
