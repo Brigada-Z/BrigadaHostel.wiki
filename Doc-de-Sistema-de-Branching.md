@@ -1,38 +1,61 @@
-# Sistema de Branching - BrigadaHostel
+# Sistema Branching BrigadaHostel
 
-Para garantizar un flujo de trabajo organizado y colaborativo, el proyecto utiliza el siguiente modelo de ramas y convenciones de commits.
+## Flujo de branching aplicado en el proyecto
 
-## Modelo de Ramas
+El proyecto BrigadaHostel utiliza un flujo de trabajo basado en Git Flow con las ramas principales `main` y `develop` en el repositorio.
 
-El repositorio se organiza siguiendo una adaptación de GitFlow:
+### Ramas principales
 
-1.  **`main`**: Rama productiva. Contiene el código estable y versiones finales de entrega.
-2.  **`develop`**: Rama de integración. Aquí se consolidan todas las funcionalidades antes de pasar a `main`.
-3.  **Ramas de Tareas (`feature/`, `fix/`, `docs/`)**:
-    *   `feature/<nombre-tarea>`: Para nuevas funcionalidades.
-    *   `fix/<nombre-error>`: Para corrección de errores.
-    *   `docs/<tema>`: Para cambios en documentación.
-4.  **Ramas de Evaluación Personal**:
-    *   `DashBoard---Ev.2---<Nombre>`: Ramas específicas para entregas individuales.
+- `main`: rama estable y lista para producción.
+- `develop`: rama de integración donde se centralizan los cambios antes de pasar a producción.
 
-### Flujo de Trabajo
-- Todo cambio debe iniciar en una rama de tarea o personal.
-- Una vez finalizada la tarea, se realiza un Pull Request (PR) hacia `develop`.
-- Tras la validación en `develop`, se integran los cambios a `main`.
+### Ramas de trabajo utilizadas
 
-## Convenciones de Commits
+- `Modelado_EV2_Mauricio_Ferreyra`: rama personal utilizada para la actualización del README y su posterior merge a `develop`.
+- `feature/Modelado_EV2_Mauricio_Ferreyra_metricas`: rama de funcionalidad relacionada con métricas.
+- `feature/dashboard-ev3`: rama de desarrollo de la interfaz de dashboard.
+- `feature/index.html`: rama de desarrollo de la página inicial.
+- `feature/modelado-ev3`: rama de modelado funcional.
+- `feature/quienes-somos`: rama de contenido para la sección "Quiénes Somos".
 
-Los mensajes de commit deben ser claros y descriptivos, utilizando los siguientes prefijos:
+### Ramas remotas relevantes
 
-| Prefijo | Descripción | Ejemplo |
-|:--- |:--- |:--- |
-| `feat:` | Nueva funcionalidad | `feat: agregar formulario de reserva` |
-| `fix:` | Corrección de error | `fix: corregir link roto en dashboard` |
-| `refactor:` | Mejora de código sin cambiar funcionalidad | `refactor: limpiar estilos redundantes` |
-| `docs:` | Cambios en documentación | `docs: actualizar guía de branching` |
-| `style:` | Cambios de formato (espacios, comas, etc.) | `style: indentar archivos HTML` |
+El repositorio remoto incluye:
 
-## Reglas de Oro
-- **Commits Atómicos**: Cada commit debe representar un único cambio lógico.
-- **Sin JavaScript**: Las funcionalidades deben resolverse mediante CSS puro siempre que sea posible.
-- **Validación W3C**: Todo código HTML/CSS debe pasar los validadores oficiales.
+- `origin/main`
+- `origin/develop`
+- `origin/Modelado_EV2_Mauricio_Ferreyra`
+- `origin/feature/Modelado_EV2_Mauricio_Ferreyra_metricas`
+- `origin/feature/dashboard-ev3`
+- `origin/feature/index.html`
+- `origin/feature/modelado-ev3`
+- `origin/feature/quienes-somos`
+- Otras ramas de colaboradores asociadas a trabajos paralelos en el proyecto.
+
+## Práctica aplicada en el repositorio
+
+- La rama `develop` está presente y se usa como rama de integración.
+- Las ramas de trabajo se crean desde `develop` y se integran nuevamente en `develop`.
+- Los cambios documentados en el README se hicieron en la rama `Modelado_EV2_Mauricio_Ferreyra` y se integraron a `develop`.
+- El merge de la rama personal en `develop` se realizó con mensajes de commit de documentación.
+
+## Convenciones de commit aplicadas
+
+En los cambios realizados en el proyecto se emplean prefijos claros en los mensajes de commit:
+
+- `docs:` para cambios en documentación.
+- `feat:` para nuevas funcionalidades.
+- `fix:` para correcciones.
+- `refactor:` para mejoras internas.
+
+### Ejemplo aplicado
+
+```bash
+git commit -m "docs: actualización y reorganización de secciones en README"
+```
+
+## Integración de los cambios
+
+- La rama `Modelado_EV2_Mauricio_Ferreyra` se comprometió localmente con los cambios del README.
+- Los cambios se fusionaron en la rama `develop` mediante un merge controlado.
+- `develop` mantiene la integración de las mejoras documentadas y actúa como la rama principal de integración.
