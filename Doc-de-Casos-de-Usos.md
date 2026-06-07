@@ -4,5 +4,5 @@ https://docs.google.com/document/d/1Cw9kx7ktwd8DpV-nK0ZMNtPYXfH9zyVy/edit?rtpof=
 Documento editable de caso de uso del Sistema de Gestión Hotelera:
 https://docs.google.com/document/d/1TVhcWKyMtwfpit5gkHcG8qmWG0CuDUFW/edit?rtpof=true#heading=h.mmscmozi9aj1 
 
-Documento editable de Historias de Usuarios: 
+Documento editable de Historias de Usuarios:
 https://docs.google.com/document/d/18QeDnZ1z0mWFs8Uf9O5nJ1F-nfdv1kqy/edit#heading=h.en7m3ye50mdn 
