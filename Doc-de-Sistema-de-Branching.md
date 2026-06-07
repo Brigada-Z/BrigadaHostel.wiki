@@ -11,12 +11,14 @@ El proyecto BrigadaHostel utiliza un flujo de trabajo basado en Git Flow con las
 
 ### Ramas de trabajo utilizadas
 
+- `Dashboard_EV3_Agustin_Gallardo: Correccion y reestructuracion del Dashboard.
 - `Modelado_EV2_Mauricio_Ferreyra`: rama personal utilizada para la actualización del README y su posterior merge a `develop`.
 - `feature/Modelado_EV2_Mauricio_Ferreyra_metricas`: rama de funcionalidad relacionada con métricas.
-- `feature/dashboard-ev3`: rama de desarrollo de la interfaz de dashboard.
+- `feature/dashboard-ev3`: rama de actualizacion de seccion del Dashboard.
 - `feature/index.html`: rama de desarrollo de la página inicial.
 - `feature/modelado-ev3`: rama de modelado funcional.
 - `feature/quienes-somos`: rama de contenido para la sección "Quiénes Somos".
+- `correcciones/Alejo_Camolotto`: actualizacion de readme y correccion del dashboard.
 
 ### Ramas remotas relevantes
 
