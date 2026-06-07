@@ -39,10 +39,24 @@ Jueves 7 de mayo – 21:00 hs Modificación de la página Home, incorporando un 
 Jueves 7 de mayo – 22:30 a 23:30 hs Reunión informativa y estructurada para la planificación final de la división y priorización de tareas. Se trataron temas sobre el proceso del proyecto y la eliminación de obstáculos para asegurar el cumplimiento de la evidencia.
 
 **Junio 2026**
-(Completar)
-Ejemplo:
-Baja de un integrante del equipo.
-Incorporación de nuevas responsabilidades entre los miembros restantes.
+**Avances**
+* Maquetado responsive iniciado en rama develop con HTML5, CSS3 y Bootstrap.
+* Home/Landing Page en construcción: propuesta de valor y navegación principal.
+* Quienes Somos redactado con información del equipo y misión del proyecto.
+* Dashboard por rol definido: vistas diferenciadas para Administrador y Cliente.
+* Casos de uso documentados en Wiki, con flujos principales y alternativos.
+* Historias de usuario redactadas desde la perspectiva del cliente y administrador.
+
+**Organización**
+* Gestión de versiones siguiendo criterios de Evidencia 2.
+* Validación de maquetas con W3C y Lighthouse en curso.
+* README en rama develop preparado para actualización final en main.
+
+**Pendientes**
+* Completar formularios en maquetas (sin validación JS).
+* Especificar herramientas utilizadas en diseño (ej. IA o prototipado).
+* Merge de avances en develop hacia main para entrega oficial.
+
 Julio 2026
 (Completar)
 
