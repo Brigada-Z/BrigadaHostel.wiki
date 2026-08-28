@@ -1,3 +1,8 @@
+
+Documento editable de Diagrama Entidad-Relación (DER): https://docs.google.com/document/d/1axC_hDox6J1DnNcacJ8yJWzXzzCIr_PJ/edit?usp=drive_link&ouid=118340473388516459474&rtpof=true&sd=true
+
+Documento editable de Modelo Relacional (MR): https://docs.google.com/document/d/1Rg699XYvmi3Itrm-kYQrTizUK7HqlI8I/edit?usp=drive_link&ouid=118340473388516459474&rtpof=true&sd=true
+
 Documento editable de Casos de Usos con respectivos Diagramas UML, con respectivas correcciones: 
 https://docs.google.com/document/d/1Cw9kx7ktwd8DpV-nK0ZMNtPYXfH9zyVy/edit?rtpof=true&tab=t.0
 
