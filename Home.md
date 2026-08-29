@@ -12,13 +12,10 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
 3. [Doc de Casos de Usos](Doc-de-Casos-de-Usos)  
    Modelado de interacciones y requisitos del sistema.
 
-4. [Doc de Sistema de Branching](Doc-de-Sistema-de-Branching)  
-   Guía técnica sobre la organización de ramas en GitHub.
-
-5. [Wiki – BrigadaHostel](Wiki---BrigadaHostel)  
+4. [Wiki – BrigadaHostel](Wiki---BrigadaHostel)  
    Página general con información complementaria.
 
-6. [Home](Home)  
+5. [Home](Home)  
    Portada por defecto de la wiki.
 
 
