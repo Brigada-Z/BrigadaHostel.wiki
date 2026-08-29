@@ -9,7 +9,7 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
 2. [Novedades en equipo](Novedades-en-equipo)  
    Registro de avances, acuerdos y comunicación interna del grupo.
 
-3. [Doc de Casos de Usos](Doc-de-Casos-de-Usos)  
+3. [Doc de Modelado y Arquitectura](Doc-de-Casos-de-Usos)  
    Modelado de interacciones y requisitos del sistema.
 
 4. [Wiki – BrigadaHostel](Wiki---BrigadaHostel)  
