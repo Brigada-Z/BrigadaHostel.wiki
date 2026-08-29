@@ -1,5 +1,5 @@
 ******GRUPO DE TRABAJO BRIGADA Z:******
-1. Giuliano, BATISTELA - DNI 42561123 - https://github.com/gbatistela
+1. Giuliano, BATISTELA - DNI 42561123 - https://github.com/gbatistela - **No tuvo participación en esta Evidencia, no argumentó el por qué**
 2. Alejo Nicolas, CAMOLOTTO - DNI 44606044 - https://github.com/Camolotto
 3. Mauricio Emiliano, FERREYRA - DNI 38158836 - https://github.com/EmiTeck
 4. Agustin Nicolas, GALLARDO - DNI 41600077 - https://github.com/agstudio98
@@ -57,11 +57,36 @@ Jueves 7 de mayo – 22:30 a 23:30 hs Reunión informativa y estructurada para l
 * Especificar herramientas utilizadas en diseño (ej. IA o prototipado).
 * Merge de avances en develop hacia main para entrega oficial.
 
-Julio 2026
-(Completar)
-
 **Agosto 2026**
-(Completar)
+Minuta de Scrum: Sincronización de Sprint - Frontend y Base de Datos
+Proyecto: BrigadaHostel
+
+Repositorio: Brigada-Z/BrigadaHostel (Rama: develop)
+
+1. Registro de Asistencia y Participacion del Equipo
+Se deja constancia formal de que el integrante Giuliano BATISTELLA (DNI 42.561.123, usuario de GitHub: @gbatistela) no tuvo participacion activa en el desarrollo de las tareas correspondientes a esta evidencia y entrega. Asimismo, se informa que el integrante no comunico previamente ni justifico ante el equipo las razones de su ausencia o falta de colaboracion en las actividades asignadas.
+
+2. Estado de Avance por Areas de Trabajo
+Area de Frontend (Desarrollo en Angular)
+Durante el presente ciclo de trabajo se avanzó en la construccion de la capa de presentacion y consumo de servicios REST para el modulo de gestion de hospedaje:
+
+Modelado de datos en TypeScript: Se definieron las interfaces correspondientes a las entidades de Habitacion y Reserva, estableciendo los tipos de datos necesarios para la comunicacion con el backend, incluyendo identificadores, estados de reserva, capacidades y precios.
+
+Implementacion de servicios HTTP: Se creo la clase de servicio encargada de realizar las peticiones al servidor para obtener el listado general de habitaciones, filtrar la disponibilidad en tiempo real y actualizar los estados de cada plaza.
+
+Desarrollo del componente de visualizacion: Se estructuro el componente Angular para el listado de habitaciones, incorporando la logica de suscripcion a los observables del servicio, control de estados de carga y gestion de errores en la respuesta de la API.
+
+Area de Base de Datos y Modelo Relacional
+Se reestructuro la arquitectura de persistencia de datos con el fin de abarcar de manera integral el flujo operativo del hostel:
+
+Rediseño de la arquitectura de datos: Se definieron las entidades principales compuestas por Huespedes, Habitaciones, Usuarios, Reservas y Pagos, estableciendo sus relaciones ordinales y cardinales.
+
+Elaboracion de diagramas conceptuales: Se genero la representacion del Diagrama Entidad-Relacion (DER) documentando las claves primarias y foraneas que vinculan las operaciones de reserva con los pagos emitidos y el usuario administrativo que gestiona cada registro.
+
+Definicion del esquema DDL: Se redactaron las sentencias SQL para la creacion de tablas, aplicando restricciones de integridad referencial, valores unicos y tipos enumerados para estados de reservas y metodos de pago.
+
+3. Impedimentos y Riesgos Detectados
+Redistribucion de carga operativa: La falta de participacion del integrante Giuliano Batistella genero un desfasaje en la distribucion original de tareas del sprint, requiriendo que el resto de los miembros asuma la cobertura de sus entregables sin previo aviso.
 
 **Septiembre 2026**
 (Completar)
