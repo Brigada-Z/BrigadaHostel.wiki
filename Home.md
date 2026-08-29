@@ -16,7 +16,7 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
    Página general con información complementaria.
 
 5. [Uso de IA](Uso-de-IA)  
-   erramientas de Inteligencia Artificial
+   Herramientas de Inteligencia Artificial
 
 6. [Home](Home)  
    Portada por defecto de la wiki.
