@@ -15,7 +15,10 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
 4. [Wiki – BrigadaHostel](Wiki---BrigadaHostel)  
    Página general con información complementaria.
 
-5. [Home](Home)  
+5. [Uso de IA](Uso-de-IA)  
+   erramientas de Inteligencia Artificial
+
+6. [Home](Home)  
    Portada por defecto de la wiki.
 
 
