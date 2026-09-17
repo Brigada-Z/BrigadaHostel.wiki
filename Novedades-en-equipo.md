@@ -89,7 +89,35 @@ Definicion del esquema DDL: Se redactaron las sentencias SQL para la creacion de
 Redistribucion de carga operativa: La falta de participacion del integrante Giuliano Batistella genero un desfasaje en la distribucion original de tareas del sprint, requiriendo que el resto de los miembros asuma la cobertura de sus entregables sin previo aviso.
 
 **Septiembre 2026**
-(Completar)
+Mauricio Emiliano Ferreyra (@EmiTeck)
+Módulo Operaciones: Desarrollo e integración de lógica y componentes del módulo de operaciones.
+
+Modelado de Procesos: Elaboración y ajuste del Diagrama BPMN para el flujo operativo.
+
+Documentación & Gestión: Redacción y estructuración de la documentación en la Wiki de GitHub y preparación del paquete de entregables en Google Drive.
+
+Alejo Nicolás Camolotto (@Camolotto)
+Módulo Huéspedes: Desarrollo y maquetado funcional del módulo de gestión de huéspedes.
+
+Control de Versiones & Git: Actualización del archivo README.md y corrección/mantenimiento del esquema de branching del repositorio.
+
+Agustín Nicolás Gallardo (@agstudio98)
+Dashboard: Desarrollo de la interfaz principal del cuadro de mando y métricas del sistema hotelero.
+
+Integración de Flujos: Conexión e integración end-to-end de los diferentes flujos de trabajo de la aplicación.
+
+Jorge Francisco Quevedo (@JQuevedoJorge)
+Formularios Reactivos: Implementación de formularios reactivos con validaciones de entrada en tiempo real.
+
+Vistas SPA: Desarrollo de la vista Single Page Application (SPA) para la sección "Quiénes Somos".
+
+Oscar Alberto Quevedo (@Oscar-Quevedo)
+Angular & HttpClient: Configuración y consumo de servicios HTTP en Angular mediante HttpClient.
+
+Servicios & Backend Simulado: Estructuración e integración de la base de datos simulada con db.json y json-server.
+
+Giuliano Batistella (@gbatistela)
+Modelado de Procesos: Identificación y diagramación de procesos mediante modelado BPMN.
 
 **Octubre 2026**
 (Completar)
