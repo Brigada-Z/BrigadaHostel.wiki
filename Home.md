@@ -22,5 +22,5 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
    Portada por defecto de la wiki.
 
 7. [Branching](Branching)
-   Modelo GitFlow del proyecto: ramas y commits.
+    Modelo GitFlow del proyecto: ramas y commits.
 
