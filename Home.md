@@ -21,4 +21,6 @@ A continuación se presenta el índice de la wiki, organizado por orden de prior
 6. [Home](Home)  
    Portada por defecto de la wiki.
 
+7. [Branching](Branching)
+
 
