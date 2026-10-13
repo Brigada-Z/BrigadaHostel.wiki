@@ -1,6 +1,6 @@
-Documento editable de Identificación del Proceso (BPMN): https://docs.google.com/document/d/1c5a4pQTcAM_l54dXRWF2Q8Ob9eCGu6LW/edit
+Corrección Ev. 5 Gateway - Identificación del Proceso (BPMN): https://docs.google.com/document/d/1EFIbDWVOAoTY6XmMia23Ak9otojIrPzs/edit 
 
-Diagrama bpmn_reserva_hotelera.pdf: https://drive.google.com/drive/u/0/folders/1ThttqlXlPoejfZ5zQv1_3tBC1bFskUBx
+Corrección Ev. 5 Gateway Diagrama bpmn_reserva_hotelera.pdf: https://drive.google.com/drive/u/0/folders/1ep42TM9wk96-S4LdAuSR_Z3K_SuckQnN
 
 Diagrama bpmn_reserva_hotelera.html: https://drive.google.com/file/d/1wYzRSWbVDQcPuieBCln4nTPM8vhAS2ci/view?usp=drive_link
 
