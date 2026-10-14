@@ -120,27 +120,15 @@ Giuliano Batistella (@gbatistela)
 Modelado de Procesos: Identificación y diagramación de procesos mediante modelado BPMN.
 
 **Octubre 2026**
-(Completar)
+* Oscar Quevedo (Inicio / Home): Se adaptó la vista principal para consumir endpoints reales de Django, eliminando datos estáticos y garantizando un diseño totalmente responsive, así como la validación sin errores en W3C y Lighthouse.
+* Jorge Quevedo (Sobre Nosotros): Se conectó de forma exitosa el formulario de contacto con el backend de Django, cumpliendo rigurosamente con los estándares de W3C y Lighthouse.
+* Agustín Gallardo (Dashboard y BBDD): Se migró el Dashboard a Django, configurando una base de datos relacional (descartando SQLite) junto con su script de datos iniciales, además de establecer la conexión con el backend y validar los códigos de estado HTTP mediante vistas APIView.
+* Emiliano Ferreyra (Métricas, Operaciones y UML): Se integró la sección de Métricas/Operaciones con los endpoints de Django y se elaboró el Modelado y Arquitectura de Software en UML (Modelo de Componentes con dependencias/bases de datos y Modelo de Secuencia con fragmentos alt/opt/loop).
+* Alejo Camolotto (Huéspedes y README): Se adaptó la gestión de Huéspedes al backend de Django con sus respectivas validaciones de campo y personalizadas, manteniendo actualizado el archivo README en la rama main.
 
 **Noviembre 2026**
 (Completar)
 
-**Registro de Incidentes Relevantes**
-Esta sección se utiliza para documentar situaciones importantes que afecten el desarrollo del proyecto.
-(Ejemplo) Problemas técnicos con repositorio (fecha).
-(Ejemplo) Conflictos de integración de código.
-(Ejemplo) Retrasos en entregas parciales.
 
-_Cambios en el Equipo_
-Registrar aquí cualquier modificación en la composición del equipo.
-(Ejemplo) Fecha – Baja de integrante.
-(Ejemplo) Fecha – Redistribución de roles.
-(Ejemplo) Fecha – Cambio de líder de proyecto.
-
-_Observaciones Generales_
-Espacio abierto para anotar:
-Mejoras en la dinámica del equipo.
-Herramientas nuevas implementadas.
-Aprendizajes grupales.
 
 
