@@ -1,3 +1,9 @@
+Documento editable Modelado UML de Componentes y Secuencia: https://docs.google.com/document/d/1B8Drt2Amd0XpuQkGMXTJTb5UmRIwmv0L/edit
+
+A.2 Diagrama de componentes UML.pdf: https://drive.google.com/file/d/1RejhQv16wqd9mMFI-wqVky7LQnvLJp4C/view?usp=drive_link
+
+B.3 Diagrama de Secuencia UML.pdf: https://drive.google.com/file/d/1w8BlVT_bOFj1JbV8AlN30fad4cgXc2Ks/view?usp=drive_link
+
 Corrección Ev. 5 Gateway - Identificación del Proceso (BPMN): https://docs.google.com/document/d/1EFIbDWVOAoTY6XmMia23Ak9otojIrPzs/edit 
 
 Corrección Ev. 5 Gateway Diagrama bpmn_reserva_hotelera.pdf: https://drive.google.com/drive/u/0/folders/1ep42TM9wk96-S4LdAuSR_Z3K_SuckQnN
