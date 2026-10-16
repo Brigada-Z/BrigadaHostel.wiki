@@ -1,1 +1,0 @@
-Url de la Caratula:
